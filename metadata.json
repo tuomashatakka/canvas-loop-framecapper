@@ -1,0 +1,5 @@
+{
+  "name": "Canvas Timer App",
+  "description": "A React application that displays a timer on an HTML canvas, rendered inside a modal. It uses requestAnimationFrame for a smooth, efficient animation loop and demonstrates concepts like React Context for state management, custom hooks, and double-buffering on the canvas for flicker-free updates.",
+  "requestFramePermissions": []
+}
