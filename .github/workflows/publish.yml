@@ -22,7 +22,7 @@ jobs:
           scope: '@tuomashatakka'
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Publish
         run: npm publish --access public
